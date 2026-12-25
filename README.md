@@ -7,7 +7,7 @@
 
 <p align="center">
   <a href="https://davidchen617.github.io/davidlog.io/"><img src="https://img.shields.io/badge/Blog-davidlog-0A66C2?style=flat-square" alt="Blog"/></a>
-  <a href="mailto:a880617c@gmail.com"><img src="https://img.shields.io/badge/Email-a880617c%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="mailto:davish.tw@gmail.com"><img src="https://img.shields.io/badge/Email-davish.tw%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
   <img src="https://img.shields.io/badge/CKAD-Certified-326CE5?style=flat-square&logo=kubernetes&logoColor=white" alt="CKAD"/>
 </p>
 
